@@ -1,0 +1,1 @@
+import{i,n,r,t}from"./index-ClEfOHM-.js";var e={},a={class:`about`},o=t(e,[[`render`,function(t,e){return i(),r(`div`,a,[...e[0]||=[n(`h1`,null,`This is an about page`,-1)]])}]]);export{o as default};
